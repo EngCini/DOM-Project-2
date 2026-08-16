@@ -1,0 +1,26 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    
+}
+
+#color-box {
+    width: 500px;
+    height: 200px;
+    background-color: slateblue;
+    margin-bottom: 50px;
+}
+
+#change-color-btn {
+    padding: 15px;
+    font-size: 25px;
+    border: gray 4px solid;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+#change-color-btn:hover {
+    background-color: lightblue;
+}
